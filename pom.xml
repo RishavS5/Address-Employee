@@ -9,10 +9,10 @@
 		<version>3.5.3</version>
 		<relativePath /> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.AddressService</groupId>
-	<artifactId>AddressService</artifactId>
+	<groupId>com.EmployeeService</groupId>
+	<artifactId>EmployeeService</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>AddressService</name>
+	<name>EmployeeService</name>
 	<description>Demo project for Spring Boot</description>
 	<url />
 	<licenses>
