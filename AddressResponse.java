@@ -1,4 +1,4 @@
-package com.AddressService.AddressService.Entity;
+package com.EmployeeService.EmployeeService.Entity;
 
 public class AddressResponse {
 
